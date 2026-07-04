@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "kind": "niivue_static_study",
-  "generatedAt": "2026-07-01T02:35:51+00:00",
+  "generatedAt": "2026-07-04T16:44:31+00:00",
   "study": {
     "id": "nki_a00039636_t1",
     "title": "Neuroradiology Quizzer Review Build",
@@ -6230,9 +6230,143 @@
       "reviewNote": "Composite/renamed FreeSurfer corpus callosum segment."
     },
     {
+      "id": "central_sulcus",
+      "displayName": "Central sulcus",
+      "targetName": "Central sulcus",
+      "laterality": "left",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "cortex"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Central sulcus. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: freesurfer_seed.",
+        "Excellent landmark; Destrieux explicit sulcal label.",
+        "Localization status: auto_point_from_freesurfer (qc_auto_point) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Central sulcus",
+        "central sulcus",
+        "Left S central",
+        "S_central"
+      ],
+      "aliases": [
+        "Left S central",
+        "S_central"
+      ],
+      "references": [
+        "Target tab curation workbook",
+        "FreeSurfer generated inventory",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "FreeSurfer Destrieux aparc.a2009s",
+          "label": "S_central",
+          "value": 11146
+        }
+      ],
+      "sourceStrategy": "freesurfer_seed",
+      "userAction": "qc_auto_point",
+      "localizationStatus": "auto_point_from_freesurfer",
+      "labelValue": 81,
+      "color": "#c74ef2",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/081_central_sulcus.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 49886,
+        "sha256": "012d75b6e5d8ee3f23688759b5600196e3f3df0b1be7c2a008e1cb24e24acbe0",
+        "voxelCount": 6852,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 92,
+            "j": 103,
+            "k": 114
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 94,
+            "areaVoxelCount": 271,
+            "voxel": {
+              "i": 94,
+              "j": 97,
+              "k": 119
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 92,
+            "areaVoxelCount": 319,
+            "voxel": {
+              "i": 103,
+              "j": 92,
+              "k": 124
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 120,
+            "areaVoxelCount": 262,
+            "voxel": {
+              "i": 97,
+              "j": 97,
+              "k": 120
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 192,
+          "removedVoxelCount": 192,
+          "addedVoxelCount": 257,
+          "filledVoxelCount": 257,
+          "netVoxelChange": 65
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "central_sulcus_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Central sulcus.",
+          "status": "draft",
+          "hint": "Auto-populated from FreeSurfer label; QC before release.",
+          "voxel": {
+            "i": 162,
+            "j": 66,
+            "k": 105
+          },
+          "worldMm": {
+            "x": -34.5,
+            "y": -2.023,
+            "z": 57.977
+          }
+        }
+      ],
+      "reviewNote": "Excellent landmark; Destrieux explicit sulcal label."
+    },
+    {
       "id": "marginal_sulcus_pars_marginalis",
-      "displayName": "Marginal sulcus (pars marginalis)",
-      "targetName": "Marginal sulcus (pars marginalis)",
+      "displayName": "Pars marginalis",
+      "targetName": "Pars marginalis",
       "laterality": "left",
       "difficulty": "advanced",
       "audienceLevel": "advanced",
@@ -6240,7 +6374,7 @@
         "cortex",
         "limbic"
       ],
-      "description": "Draft T1 MPRAGE annotation target for Marginal sulcus (pars marginalis). This entry needs localization and QC before viewer release.",
+      "description": "Draft T1 MPRAGE annotation target for Pars marginalis. This entry needs localization and QC before viewer release.",
       "relationships": {},
       "clinicalNotes": [
         "Source strategy: freesurfer_seed.",
@@ -6248,12 +6382,15 @@
         "Localization status: auto_point_from_freesurfer (qc_auto_point) in FreeSurfer conformed T1.mgz space."
       ],
       "acceptedAnswers": [
+        "Pars marginalis",
+        "pars marginalis",
         "Marginal sulcus (pars marginalis)",
         "marginal sulcus (pars marginalis)",
         "Left S cingul Marginalis",
         "S_cingul-Marginalis"
       ],
       "aliases": [
+        "Marginal sulcus (pars marginalis)",
         "Left S cingul Marginalis",
         "S_cingul-Marginalis"
       ],
@@ -6278,12 +6415,12 @@
       "color": "#8af24e",
       "hasOverlay": true,
       "overlay": {
-        "url": "annotations/083_marginal_sulcus_pars_marginalis.nii.gz",
-        "sourceKind": "freesurfer_seed_split",
-        "reviewStatus": "needs_review",
-        "bytes": 46338,
-        "sha256": "8df6fcbdbe00e7b1a5b1e95a564080432b8917c18a5996a98518660bb8d117b1",
-        "voxelCount": 522,
+        "url": "annotations/083_pars_marginalis.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46573,
+        "sha256": "182cade2e70df1589a5b5061702bf951df0a3b4ff9a4aeac7ba64e0abef04734",
+        "voxelCount": 1135,
         "bestSlices": {
           "coordinateSpace": "viewer_ras_voxel",
           "shape": [
@@ -6292,47 +6429,62 @@
             160
           ],
           "centroidVoxel": {
-            "i": 114,
-            "j": 91,
-            "k": 105
+            "i": 118,
+            "j": 81,
+            "k": 115
           },
           "sagittal": {
             "axis": 0,
-            "sliceIndex": 113,
-            "areaVoxelCount": 96,
+            "sliceIndex": 116,
+            "areaVoxelCount": 110,
             "voxel": {
-              "i": 113,
-              "j": 90,
-              "k": 106
+              "i": 116,
+              "j": 81,
+              "k": 116
             }
           },
           "coronal": {
             "axis": 1,
-            "sliceIndex": 88,
-            "areaVoxelCount": 58,
+            "sliceIndex": 85,
+            "areaVoxelCount": 124,
             "voxel": {
-              "i": 114,
-              "j": 88,
-              "k": 106
+              "i": 118,
+              "j": 85,
+              "k": 108
             }
           },
           "axial": {
             "axis": 2,
-            "sliceIndex": 103,
-            "areaVoxelCount": 59,
+            "sliceIndex": 107,
+            "areaVoxelCount": 58,
             "voxel": {
-              "i": 115,
-              "j": 92,
-              "k": 103
+              "i": 119,
+              "j": 87,
+              "k": 107
             }
           }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "closeIterations": 1,
+          "removedIslandCount": 2,
+          "removedIslandVoxelCount": 4,
+          "sliceFilledVoxelCount": 75,
+          "removedVoxelCount": 79,
+          "addedVoxelCount": 50,
+          "filledVoxelCount": 50,
+          "netVoxelChange": -29
         }
       },
       "quizTargets": [
         {
           "id": "marginal_sulcus_pars_marginalis_mpr_1",
           "view": "mpr",
-          "prompt": "Identify the Marginal sulcus (pars marginalis).",
+          "prompt": "Identify the Pars marginalis.",
           "status": "draft",
           "hint": "Auto-populated from FreeSurfer label; QC before release.",
           "voxel": {
@@ -7349,14 +7501,131 @@
         }
       },
       "quizTargets": []
+    },
+    {
+      "id": "pituitary_gland",
+      "displayName": "Pituitary gland",
+      "targetName": "Pituitary gland",
+      "laterality": "midline",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "skull_base",
+        "midline"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Pituitary gland. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "Midline sellar endocrine structure; distinct from the pituitary fossa/sella.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Pituitary gland",
+        "pituitary gland"
+      ],
+      "aliases": [],
+      "references": [
+        "Browser-created accepted mask"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Pituitary gland"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 108,
+      "color": "#f2844e",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/108_pituitary_gland.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46149,
+        "sha256": "29ecb85901359912256e434c9bba33c0136c842256b6bcf1542674308a8dcd9b",
+        "voxelCount": 496,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 126,
+            "j": 142,
+            "k": 52
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 126,
+            "areaVoxelCount": 66,
+            "voxel": {
+              "i": 126,
+              "j": 141,
+              "k": 52
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 141,
+            "areaVoxelCount": 55,
+            "voxel": {
+              "i": 126,
+              "j": 141,
+              "k": 52
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 53,
+            "areaVoxelCount": 103,
+            "voxel": {
+              "i": 126,
+              "j": 142,
+              "k": 53
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 33,
+          "removedVoxelCount": 33,
+          "addedVoxelCount": 5,
+          "filledVoxelCount": 5,
+          "netVoxelChange": -28
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "pituitary_gland_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Pituitary gland.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring sellar landmarks."
+        }
+      ],
+      "reviewNote": "Midline sellar endocrine structure; distinct from the pituitary fossa/sella."
     }
   ],
   "summary": {
-    "structureCount": 57,
-    "overlayCount": 57,
+    "structureCount": 59,
+    "overlayCount": 59,
     "missingOverlayCount": 0,
-    "targetStructureCount": 99,
-    "acceptedOverlayCount": 24
+    "targetStructureCount": 100,
+    "acceptedOverlayCount": 27
   },
   "sourceFiles": {
     "finalizedDir": "data/finalized",

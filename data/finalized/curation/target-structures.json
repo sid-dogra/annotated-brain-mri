@@ -2246,6 +2246,48 @@
       "quizQuestions": []
     },
     {
+      "id": "pituitary_gland",
+      "preferredName": "Pituitary gland",
+      "aliases": [],
+      "acceptedAnswers": [
+        "Pituitary gland",
+        "pituitary gland"
+      ],
+      "difficulty": "beginner",
+      "systems": [
+        "skull_base",
+        "midline"
+      ],
+      "laterality": "midline",
+      "description": "Draft T1 MPRAGE annotation target for Pituitary gland. This entry needs localization and QC before viewer release.",
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "Midline sellar endocrine structure; distinct from the pituitary fossa/sella.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Pituitary gland"
+        }
+      ],
+      "quizTargets": [
+        {
+          "id": "pituitary_gland_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Pituitary gland.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring sellar landmarks."
+        }
+      ],
+      "references": [
+        "Browser-created accepted mask"
+      ],
+      "includeInViewer": true,
+      "quizQuestions": [],
+      "curationNote": "Added from browser-created accepted mask; review in viewer/ITK-SNAP."
+    },
+    {
       "id": "pons",
       "preferredName": "Pons",
       "aliases": [
@@ -4687,12 +4729,15 @@
     },
     {
       "id": "marginal_sulcus_pars_marginalis",
-      "preferredName": "Marginal sulcus (pars marginalis)",
+      "preferredName": "Pars marginalis",
       "aliases": [
+        "Marginal sulcus (pars marginalis)",
         "Left S cingul Marginalis",
         "S_cingul-Marginalis"
       ],
       "acceptedAnswers": [
+        "Pars marginalis",
+        "pars marginalis",
         "Marginal sulcus (pars marginalis)",
         "marginal sulcus (pars marginalis)",
         "Left S cingul Marginalis",
@@ -4704,7 +4749,7 @@
         "limbic"
       ],
       "laterality": "left",
-      "description": "Draft T1 MPRAGE annotation target for Marginal sulcus (pars marginalis). This entry needs localization and QC before viewer release.",
+      "description": "Draft T1 MPRAGE annotation target for Pars marginalis. This entry needs localization and QC before viewer release.",
       "clinicalNotes": [
         "Source strategy: freesurfer_seed.",
         "Useful for paracentral lobule/cingulate anatomy.",
@@ -4721,7 +4766,7 @@
         {
           "id": "marginal_sulcus_pars_marginalis_mpr_1",
           "view": "mpr",
-          "prompt": "Identify the Marginal sulcus (pars marginalis).",
+          "prompt": "Identify the Pars marginalis.",
           "status": "draft",
           "hint": "Auto-populated from FreeSurfer label; QC before release.",
           "voxel": {

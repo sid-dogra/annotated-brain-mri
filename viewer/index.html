@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Neuroradiology Quizzer</title>
-    <link rel="stylesheet" href="./styles.css?v=20260628-04" />
+    <link rel="stylesheet" href="./styles.css?v=20260704-01" />
   </head>
   <body>
     <div class="app-shell">
@@ -150,6 +150,11 @@
             <input id="penSizeSlider" type="range" min="1" max="12" step="1" value="2" />
           </label>
 
+          <label class="range-field">
+            <span>Overlay opacity <strong id="editOpacityValue">0.7</strong></span>
+            <input id="editOpacitySlider" type="range" min="0.05" max="1" step="0.05" value="0.7" />
+          </label>
+
           <div class="edit-actions">
             <button type="button" id="undoEditButton">Undo</button>
             <button type="button" id="resetEditButton">Reset</button>
@@ -185,6 +190,6 @@
       </main>
     </div>
 
-    <script type="module" src="./app.js?v=20260628-04"></script>
+    <script type="module" src="./app.js?v=20260704-01"></script>
   </body>
 </html>

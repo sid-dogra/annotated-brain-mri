@@ -79,9 +79,9 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 78	forceps_major	Forceps major	Forceps major	edit_or_replace_anchor	support_anchor_needs_edit	manual_or_external_atlas	advanced	white_matter	78	242	216
 79	body_of_the_corpus_callosum	Body of the corpus callosum	Body of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	white_matter;midline	242	174	78
 80	centrum_semiovale	Centrum semiovale	Centrum semiovale	fully_place_manually	manual_required	manual_or_external_atlas	beginner	white_matter	242	78	99
-81	central_sulcus	Central sulcus	Central sulcus	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	intermediate	cortex	199	78	242
+81	central_sulcus	Central sulcus	Central sulcus	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	beginner	cortex	199	78	242
 82	hand_bump_of_the_precentral_gyrus	Hand bump of the precentral gyrus	Hand bump of the precentral gyrus	edit_or_replace_anchor	support_anchor_needs_edit	manual	advanced	cortex	242	158	78
-83	marginal_sulcus_pars_marginalis	Marginal sulcus (pars marginalis)	Marginal sulcus (pars marginalis)	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	advanced	cortex;limbic	138	242	78
+83	marginal_sulcus_pars_marginalis	Pars marginalis	Pars marginalis	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	advanced	cortex;limbic	138	242	78
 84	falx_cerebri	Falx cerebri	Falx cerebri	fully_place_manually	manual_required	manual	beginner	midline	89	242	78
 85	angular_gyrus	Angular gyrus	Angular gyrus	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	intermediate	cortex	78	125	242
 86	superior_temporal_gyrus	Superior temporal gyrus	Superior temporal gyrus	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	beginner	cortex	232	242	78
@@ -106,3 +106,4 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 105	optic_nerve	Optic nerve	Optic nerve	fully_place_manually	manual_required	manual	beginner	cranial_nerves;skull_base;orbit	95	156	242
 106	rostrum_of_the_corpus_callosum	Rostrum of the corpus callosum	Rostrum of the corpus callosum	fully_place_manually	manual_required	manual	beginner	white_matter;midline	242	116	95
 107	corpus_callosum	Corpus callosum	Corpus callosum	generated_composite	composite_from_accepted_masks	accepted_composite	beginner	white_matter;midline	210	242	78
+108	pituitary_gland	Pituitary gland	Pituitary gland	fully_place_manually	manual_required	manual	beginner	skull_base;midline	242	132	78

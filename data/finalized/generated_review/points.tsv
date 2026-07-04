@@ -81,7 +81,7 @@ labelValue	id	preferredName	userAction	sourceStrategy	voxel_i	voxel_j	voxel_k	wo
 80	centrum_semiovale	Centrum semiovale	fully_place_manually	manual_or_external_atlas							Broad white matter region; manual target may teach better than FreeSurfer white matter parcellation.
 81	central_sulcus	Central sulcus	qc_auto_point	freesurfer_seed	162	66	105	-34.5	-2.023	57.977	Excellent landmark; Destrieux explicit sulcal label.
 82	hand_bump_of_the_precentral_gyrus	Hand bump of the precentral gyrus	edit_or_replace_anchor	manual	165	66	114	-37.5	6.977	57.977	Manual point/region within precentral gyrus.
-83	marginal_sulcus_pars_marginalis	Marginal sulcus (pars marginalis)	qc_auto_point	freesurfer_seed	140	70	89	-12.5	-18.023	53.977	Useful for paracentral lobule/cingulate anatomy.
+83	marginal_sulcus_pars_marginalis	Pars marginalis	qc_auto_point	freesurfer_seed	140	70	89	-12.5	-18.023	53.977	Useful for paracentral lobule/cingulate anatomy.
 84	falx_cerebri	Falx cerebri	fully_place_manually	manual							Midline dural reflection; visible as boundary rather than segmented tissue.
 85	angular_gyrus	Angular gyrus	qc_auto_point	freesurfer_seed	171	78	65	-43.5	-42.023	45.977	High-yield parietal language/network landmark; pair with supramarginal gyrus.
 86	superior_temporal_gyrus	Superior temporal gyrus	qc_auto_point	freesurfer_seed	177	108	125	-49.5	17.977	15.977	Common temporal lobe landmark along the Sylvian fissure.
@@ -106,3 +106,4 @@ labelValue	id	preferredName	userAction	sourceStrategy	voxel_i	voxel_j	voxel_k	wo
 105	optic_nerve	Optic nerve	fully_place_manually	manual							High-yield anterior skull base/orbital apex structure adjacent to the optic chiasm.
 106	rostrum_of_the_corpus_callosum	Rostrum of the corpus callosum	fully_place_manually	manual							Small anterior-inferior corpus callosum substructure; added from browser-created accepted mask.
 107	corpus_callosum	Corpus callosum	generated_composite	accepted_composite								Composite union of rostrum, genu, body, and splenium accepted masks.
+108	pituitary_gland	Pituitary gland	fully_place_manually	manual							Midline sellar endocrine structure; distinct from the pituitary fossa/sella.

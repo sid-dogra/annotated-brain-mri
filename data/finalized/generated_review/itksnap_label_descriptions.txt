@@ -86,7 +86,7 @@
    80   242   78   99        1  1  1    "Centrum semiovale"
    81   199   78  242        1  1  1    "Central sulcus"
    82   242  158   78        1  1  1    "Hand bump of the precentral gyrus"
-   83   138  242   78        1  1  1    "Marginal sulcus (pars marginalis)"
+   83   138  242   78        1  1  1    "Pars marginalis"
    84    89  242   78        1  1  1    "Falx cerebri"
    85    78  125  242        1  1  1    "Angular gyrus"
    86   232  242   78        1  1  1    "Superior temporal gyrus"

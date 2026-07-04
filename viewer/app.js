@@ -1,5 +1,5 @@
 const DEFAULT_STUDY = "../public/studies/nki_a00039636_t1/study.json";
-const APP_BUILD_VERSION = "20260628-04";
+const APP_BUILD_VERSION = "20260704-01";
 const NIVUE_MODULE_URL = "https://cdn.jsdelivr.net/npm/@niivue/niivue@latest/dist/index.js";
 const VIEW_TYPES = {
   axial: 0,
@@ -38,6 +38,7 @@ const state = {
   editNewStructureName: "",
   editTool: "paint",
   editPenSize: 2,
+  editOverlayOpacity: 0.7,
   overlayOpacity: 0.55,
   nv: null,
   niivueReady: false,
@@ -82,6 +83,8 @@ const els = {
   createStructureButton: document.querySelector("#createStructureButton"),
   penSizeSlider: document.querySelector("#penSizeSlider"),
   penSizeValue: document.querySelector("#penSizeValue"),
+  editOpacitySlider: document.querySelector("#editOpacitySlider"),
+  editOpacityValue: document.querySelector("#editOpacityValue"),
   editDetails: document.querySelector("#editDetails"),
   undoEditButton: document.querySelector("#undoEditButton"),
   resetEditButton: document.querySelector("#resetEditButton"),
@@ -612,6 +615,18 @@ function applyEditTool() {
   state.nv.setDrawingEnabled?.(true);
 }
 
+function formatOpacity(value) {
+  return Number.parseFloat(value).toFixed(2).replace(/0$/, "").replace(/\.0$/, "");
+}
+
+function applyEditOpacity() {
+  if (!state.nv || state.mode !== "edit") {
+    return;
+  }
+  state.nv.setDrawOpacity?.(state.editOverlayOpacity);
+  state.nv.drawScene?.();
+}
+
 function editFileName(structure) {
   if (structure?.isNewStructure) {
     return `new_${slugifyName(structure.displayName)}.edited.nii.gz`;
@@ -696,7 +711,7 @@ async function syncEditDrawing() {
         throw new Error("Mask dimensions do not match the T1 volume");
       }
     }
-    state.nv.setDrawOpacity?.(0.72);
+    applyEditOpacity();
     applyEditTool();
     if (!structure.isNewStructure) {
       jumpToActiveStructure();
@@ -937,6 +952,8 @@ function renderEditToolControls() {
   });
   els.penSizeSlider.value = String(state.editPenSize);
   els.penSizeValue.textContent = String(state.editPenSize);
+  els.editOpacitySlider.value = String(state.editOverlayOpacity);
+  els.editOpacityValue.textContent = formatOpacity(state.editOverlayOpacity);
 }
 
 function renderEdit() {
@@ -984,6 +1001,7 @@ function renderEdit() {
     button.disabled = !hasStructure;
   });
   els.penSizeSlider.disabled = !hasStructure;
+  els.editOpacitySlider.disabled = !hasStructure;
   renderEditToolControls();
   updateEditOperationRanges();
 
@@ -1515,6 +1533,12 @@ els.clearButton.addEventListener("click", () => {
 els.opacitySlider.addEventListener("input", event => {
   state.overlayOpacity = Number.parseFloat(event.target.value);
   syncActiveViewer();
+});
+
+els.editOpacitySlider.addEventListener("input", event => {
+  state.editOverlayOpacity = Number.parseFloat(event.target.value);
+  renderEditToolControls();
+  applyEditOpacity();
 });
 
 els.editStructureSelect.addEventListener("change", event => {
