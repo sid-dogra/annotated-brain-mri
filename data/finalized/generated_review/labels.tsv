@@ -107,3 +107,4 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 106	rostrum_of_the_corpus_callosum	Rostrum of the corpus callosum	Rostrum of the corpus callosum	fully_place_manually	manual_required	manual	beginner	white_matter;midline	242	116	95
 107	corpus_callosum	Corpus callosum	Corpus callosum	generated_composite	composite_from_accepted_masks	accepted_composite	beginner	white_matter;midline	210	242	78
 108	pituitary_gland	Pituitary gland	Pituitary gland	fully_place_manually	manual_required	manual	beginner	skull_base;midline	242	132	78
+109	corona_radiata	Corona radiata	Corona radiata	atlas_seed_review	external_atlas_to_subject	jhu_white_matter_atlas	beginner	white_matter	242	159	78
