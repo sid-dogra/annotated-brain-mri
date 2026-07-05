@@ -4568,18 +4568,19 @@
       "systems": [
         "white_matter"
       ],
-      "laterality": "left",
-      "description": "Beginner T1 MPRAGE annotation target for the left centrum semiovale, seeded from FreeSurfer unsegmented left white matter and intended for visual QC/manual refinement.",
+      "laterality": "bilateral",
+      "description": "Draft T1 MPRAGE annotation target for Centrum semiovale. This entry needs localization and QC before viewer release.",
       "clinicalNotes": [
-        "Source strategy: FreeSurfer wmparc left unsegmented white matter scaffold.",
-        "Broad supraventricular white matter region; use as a practical teaching mask rather than a tract-specific parcellation.",
-        "Review flag: atlas/free-surfer scaffold needs visual QC and manual refinement."
+        "Source strategy: manual_or_external_atlas.",
+        "Broad white matter region; manual target may teach better than FreeSurfer white matter parcellation.",
+        "Review flag: needs_manual_localization.",
+        "Review flag: external_atlas_candidate.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
       ],
       "sourceLabels": [
         {
-          "source": "freesurfer_wmparc",
-          "label": "Left-UnsegmentedWhiteMatter",
-          "labelValue": 5001
+          "source": "manual_t1_annotation",
+          "label": "Centrum semiovale"
         }
       ],
       "quizTargets": [
@@ -4596,55 +4597,7 @@
         "radiology_landmark_candidate_list"
       ],
       "includeInViewer": true,
-      "quizQuestions": [],
-      "curationNote": "Left centrum semiovale starting mask seeded from FreeSurfer unsegmented white matter; review/edit before treating as final."
-    },
-    {
-      "id": "corona_radiata",
-      "preferredName": "Corona radiata",
-      "aliases": [
-        "Corona radiata"
-      ],
-      "acceptedAnswers": [
-        "Corona radiata",
-        "corona radiata"
-      ],
-      "difficulty": "beginner",
-      "systems": [
-        "white_matter"
-      ],
-      "laterality": "left",
-      "description": "Beginner T1 MPRAGE annotation target for the left corona radiata, seeded from the JHU ICBM-DTI-81 white-matter atlas and intended for visual QC/manual refinement.",
-      "clinicalNotes": [
-        "Source strategy: JHU ICBM-DTI-81 white-matter atlas registered to subject T1 space.",
-        "Combines left anterior, superior, and posterior corona radiata labels into one teaching mask.",
-        "Review flag: external atlas scaffold needs visual QC and manual refinement."
-      ],
-      "sourceLabels": [
-        {
-          "source": "jhu_icbm_dti_81_white_matter_labels",
-          "label": "Anterior corona radiata L",
-          "labelValue": 24
-        },
-        {
-          "source": "jhu_icbm_dti_81_white_matter_labels",
-          "label": "Superior corona radiata L",
-          "labelValue": 26
-        },
-        {
-          "source": "jhu_icbm_dti_81_white_matter_labels",
-          "label": "Posterior corona radiata L",
-          "labelValue": 28
-        }
-      ],
-      "quizTargets": [],
-      "references": [
-        "JHU ICBM-DTI-81 white-matter atlas",
-        "Beginner intracranial anatomy checklist"
-      ],
-      "includeInViewer": true,
-      "quizQuestions": [],
-      "curationNote": "Combined left anterior/superior/posterior corona radiata from JHU atlas; review/edit before treating as final."
+      "quizQuestions": []
     },
     {
       "id": "central_sulcus",
