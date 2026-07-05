@@ -2827,10 +2827,14 @@
     {
       "id": "cerebral_crus_cerebral_peduncle",
       "preferredName": "Cerebral crus (cerebral peduncle)",
-      "aliases": [],
+      "aliases": [
+        "Cerebral peduncle"
+      ],
       "acceptedAnswers": [
         "Cerebral crus (cerebral peduncle)",
-        "cerebral crus (cerebral peduncle)"
+        "cerebral crus (cerebral peduncle)",
+        "Cerebral peduncle",
+        "cerebral peduncle"
       ],
       "difficulty": "beginner",
       "systems": [
@@ -2867,7 +2871,8 @@
       ],
       "includeInViewer": true,
       "quizQuestions": [],
-      "sourceDifficulty": "intermediate"
+      "sourceDifficulty": "intermediate",
+      "curationNote": "Accepts browser-created masks saved as cerebral peduncle."
     },
     {
       "id": "sylvian_fissure",

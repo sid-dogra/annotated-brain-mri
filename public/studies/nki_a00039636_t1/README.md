@@ -9,8 +9,8 @@ FreeSurfer `orig.mgz` for more raw-MPRAGE-like contrast while preserving overlay
 alignment. The public NIfTI files are cropped in the axial direction to remove
 blank padding while keeping overlay and display-image grids identical.
 
-- Structures in manifest: 61
-- Structures with overlays: 61
+- Structures in manifest: 65
+- Structures with overlays: 65
 
 The current overlays are a generated review set unless `overlay.sourceKind` is
 `accepted_annotation`. They still need visual QC before being treated as final

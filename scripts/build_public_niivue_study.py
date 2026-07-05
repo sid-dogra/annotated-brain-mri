@@ -41,6 +41,7 @@ EDITED_MASK_SLICE_FILL_AXIS = 2
 EDITED_MASK_SLICE_FILL_AXIS_NAME = "axial"
 EDITED_MASK_SMOOTH_SIGMA = 0.75
 EDITED_MASK_SMOOTH_THRESHOLD = 0.5
+EDITED_MASK_SMOOTH_MIN_VOXELS = 100
 EDITED_MASK_CLOSE_ITERATIONS = 1
 
 
@@ -299,12 +300,19 @@ def edited_mask_cleanup(mask: np.ndarray) -> tuple[np.ndarray, dict[str, Any]]:
     keep_labels = keep_labels[keep_labels != 0]
     cleaned = np.isin(labels, keep_labels)
     slice_filled = fill_holes_by_slice(cleaned, axis=EDITED_MASK_SLICE_FILL_AXIS)
-    smoothed = (
-        ndimage.gaussian_filter(slice_filled.astype(np.float32), sigma=EDITED_MASK_SMOOTH_SIGMA)
-        >= EDITED_MASK_SMOOTH_THRESHOLD
-    )
+    skip_smoothing = np.count_nonzero(slice_filled) < EDITED_MASK_SMOOTH_MIN_VOXELS
+    if skip_smoothing:
+        smoothed = slice_filled
+    else:
+        smoothed = (
+            ndimage.gaussian_filter(
+                slice_filled.astype(np.float32),
+                sigma=EDITED_MASK_SMOOTH_SIGMA,
+            )
+            >= EDITED_MASK_SMOOTH_THRESHOLD
+        )
 
-    if EDITED_MASK_CLOSE_ITERATIONS:
+    if EDITED_MASK_CLOSE_ITERATIONS and not skip_smoothing:
         closed = ndimage.binary_closing(
             smoothed,
             structure=connectivity,
@@ -327,6 +335,8 @@ def edited_mask_cleanup(mask: np.ndarray) -> tuple[np.ndarray, dict[str, Any]]:
         "sliceFillAxis": EDITED_MASK_SLICE_FILL_AXIS_NAME,
         "smoothSigma": EDITED_MASK_SMOOTH_SIGMA,
         "smoothThreshold": EDITED_MASK_SMOOTH_THRESHOLD,
+        "smoothMinVoxels": EDITED_MASK_SMOOTH_MIN_VOXELS,
+        "skippedSmoothing": skip_smoothing,
         "closeIterations": EDITED_MASK_CLOSE_ITERATIONS,
         "removedIslandCount": len(removed_components),
         "removedIslandVoxelCount": int(
@@ -353,19 +363,27 @@ def build_mask_index(paths: list[Path]) -> dict[str, Path]:
 
 
 def choose_existing_mask(
-    target_id: str,
+    target: dict[str, Any],
     label_value: int,
     display_name: str,
     accepted_index: dict[str, Path],
     full_gyrus_index: dict[str, Path],
     rough_index: dict[str, Path],
 ) -> tuple[str, Path] | None:
+    target_id = target["id"]
     candidates = [
         target_id,
         slug(display_name),
         f"{label_value:03d}_{target_id}",
         f"{label_value:03d}_{slug(display_name)}",
     ]
+    for field in ("targetName", "aliases", "acceptedAnswers"):
+        value = target.get(field)
+        values = value if isinstance(value, list) else [value]
+        for item in values:
+            if not item:
+                continue
+            candidates.extend([str(item), f"{label_value:03d}_{slug(str(item))}"])
 
     for source_kind, index in (
         ("accepted_annotation", accepted_index),
@@ -553,7 +571,7 @@ def build_public_study(
 
         overlay: dict[str, Any] | None = None
         chosen = choose_existing_mask(
-            target_id,
+            target,
             label_value,
             display_name,
             accepted_index,

@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "kind": "niivue_static_study",
-  "generatedAt": "2026-07-05T15:54:19+00:00",
+  "generatedAt": "2026-07-05T19:49:21+00:00",
   "study": {
     "id": "nki_a00039636_t1",
     "title": "Neuroradiology Quizzer Review Build",
@@ -516,6 +516,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -1130,6 +1132,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -1452,9 +1456,9 @@
         "url": "annotations/012_optic_chiasm.nii.gz",
         "sourceKind": "accepted_annotation",
         "reviewStatus": "accepted",
-        "bytes": 45927,
-        "sha256": "8bda26c9fe88124dae5b9790d2b1ef61588896ae7bc75194084cba7ae41899e3",
-        "voxelCount": 78,
+        "bytes": 45932,
+        "sha256": "7bda44862d5e81d79c4020719a0ac3e273adae37b4de78c4a7e8d398e64154e7",
+        "voxelCount": 94,
         "bestSlices": {
           "coordinateSpace": "viewer_ras_voxel",
           "shape": [
@@ -1470,7 +1474,7 @@
           "sagittal": {
             "axis": 0,
             "sliceIndex": 126,
-            "areaVoxelCount": 8,
+            "areaVoxelCount": 9,
             "voxel": {
               "i": 126,
               "j": 142,
@@ -1480,17 +1484,17 @@
           "coronal": {
             "axis": 1,
             "sliceIndex": 141,
-            "areaVoxelCount": 23,
+            "areaVoxelCount": 24,
             "voxel": {
               "i": 128,
               "j": 141,
-              "k": 59
+              "k": 58
             }
           },
           "axial": {
             "axis": 2,
             "sliceIndex": 58,
-            "areaVoxelCount": 39,
+            "areaVoxelCount": 49,
             "voxel": {
               "i": 128,
               "j": 142,
@@ -1504,14 +1508,16 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": true,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
-          "sliceFilledVoxelCount": 16,
-          "removedVoxelCount": 16,
+          "sliceFilledVoxelCount": 0,
+          "removedVoxelCount": 0,
           "addedVoxelCount": 0,
           "filledVoxelCount": 0,
-          "netVoxelChange": -16
+          "netVoxelChange": 0
         }
       },
       "quizTargets": [
@@ -3319,6 +3325,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -3447,6 +3455,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -3573,6 +3583,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -3835,6 +3847,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -4230,6 +4244,374 @@
       "reviewNote": "FreeSurfer inferior lateral ventricle is a useful seed, but refine teaching target."
     },
     {
+      "id": "suprasellar_cistern",
+      "displayName": "Suprasellar cistern",
+      "targetName": "Suprasellar cistern",
+      "laterality": "midline",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "csf_spaces",
+        "skull_base"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Suprasellar cistern. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "Good midline CSF landmark around optic chiasm/pituitary stalk.",
+        "Review flag: needs_manual_localization.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Suprasellar cistern",
+        "suprasellar cistern"
+      ],
+      "aliases": [],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Suprasellar cistern"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 47,
+      "color": "#f24ea2",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/047_suprasellar_cistern.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46698,
+        "sha256": "831f7bfd332c79f8ef75d23aa6ef9e6ebf69be25563aab260b333679af7207e8",
+        "voxelCount": 2822,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 127,
+            "j": 136,
+            "k": 58
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 126,
+            "areaVoxelCount": 144,
+            "voxel": {
+              "i": 126,
+              "j": 136,
+              "k": 58
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 138,
+            "areaVoxelCount": 200,
+            "voxel": {
+              "i": 128,
+              "j": 138,
+              "k": 59
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 57,
+            "areaVoxelCount": 445,
+            "voxel": {
+              "i": 127,
+              "j": 136,
+              "k": 57
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 83,
+          "removedVoxelCount": 83,
+          "addedVoxelCount": 81,
+          "filledVoxelCount": 81,
+          "netVoxelChange": -2
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "suprasellar_cistern_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Suprasellar cistern.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "Good midline CSF landmark around optic chiasm/pituitary stalk."
+    },
+    {
+      "id": "interpeduncular_cistern",
+      "displayName": "Interpeduncular cistern",
+      "targetName": "Interpeduncular cistern",
+      "laterality": "midline",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "csf_spaces",
+        "brainstem"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Interpeduncular cistern. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "CSF space between cerebral peduncles.",
+        "Review flag: needs_manual_localization.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Interpeduncular cistern",
+        "interpeduncular cistern"
+      ],
+      "aliases": [],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Interpeduncular cistern"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 49,
+      "color": "#4ef281",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/049_interpeduncular_cistern.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46077,
+        "sha256": "cb8d71d32b74d15aa9b77e6629a60745144b857204daac3464062b7f4b045331",
+        "voxelCount": 261,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 127,
+            "j": 121,
+            "k": 57
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 128,
+            "areaVoxelCount": 56,
+            "voxel": {
+              "i": 128,
+              "j": 120,
+              "k": 57
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 122,
+            "areaVoxelCount": 42,
+            "voxel": {
+              "i": 127,
+              "j": 122,
+              "k": 57
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 56,
+            "areaVoxelCount": 51,
+            "voxel": {
+              "i": 127,
+              "j": 121,
+              "k": 56
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 16,
+          "removedVoxelCount": 16,
+          "addedVoxelCount": 0,
+          "filledVoxelCount": 0,
+          "netVoxelChange": -16
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "interpeduncular_cistern_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Interpeduncular cistern.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "CSF space between cerebral peduncles."
+    },
+    {
+      "id": "cerebral_crus_cerebral_peduncle",
+      "displayName": "Cerebral crus (cerebral peduncle)",
+      "targetName": "Cerebral crus (cerebral peduncle)",
+      "laterality": "left",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "white_matter",
+        "brainstem"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Cerebral crus (cerebral peduncle). This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual_or_external_atlas.",
+        "Use midbrain-level manual target.",
+        "Review flag: needs_manual_localization.",
+        "Review flag: external_atlas_candidate.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Cerebral crus (cerebral peduncle)",
+        "cerebral crus (cerebral peduncle)",
+        "Cerebral peduncle",
+        "cerebral peduncle"
+      ],
+      "aliases": [
+        "Cerebral peduncle"
+      ],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Cerebral crus (cerebral peduncle)"
+        }
+      ],
+      "sourceStrategy": "manual_or_external_atlas",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 50,
+      "color": "#f24ed2",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/050_cerebral_crus_cerebral_peduncle.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46440,
+        "sha256": "00e624ddf70e13beeef228f36da73208785333c363483bfb63e832c9404c4527",
+        "voxelCount": 1379,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 119,
+            "j": 117,
+            "k": 58
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 119,
+            "areaVoxelCount": 124,
+            "voxel": {
+              "i": 119,
+              "j": 118,
+              "k": 58
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 118,
+            "areaVoxelCount": 111,
+            "voxel": {
+              "i": 120,
+              "j": 118,
+              "k": 58
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 60,
+            "areaVoxelCount": 211,
+            "voxel": {
+              "i": 118,
+              "j": 118,
+              "k": 60
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 38,
+          "removedVoxelCount": 38,
+          "addedVoxelCount": 6,
+          "filledVoxelCount": 6,
+          "netVoxelChange": -32
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "cerebral_crus_cerebral_peduncle_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Cerebral crus (cerebral peduncle).",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "Use midbrain-level manual target."
+    },
+    {
       "id": "sylvian_fissure",
       "displayName": "Sylvian fissure",
       "targetName": "Sylvian fissure",
@@ -4353,6 +4735,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -4430,9 +4814,9 @@
         "url": "annotations/052_mammillary_body.nii.gz",
         "sourceKind": "accepted_annotation",
         "reviewStatus": "accepted",
-        "bytes": 45975,
-        "sha256": "72a81bc59365d0f5241086b475e0884176f46ff2efe1457f1cb366a02ad5e381",
-        "voxelCount": 83,
+        "bytes": 45976,
+        "sha256": "82353b628d37e38f29e81d4da74e372d2958cc7902194c454ea3e8cf649a6ef7",
+        "voxelCount": 95,
         "bestSlices": {
           "coordinateSpace": "viewer_ras_voxel",
           "shape": [
@@ -4441,14 +4825,14 @@
             160
           ],
           "centroidVoxel": {
-            "i": 126,
+            "i": 125,
             "j": 126,
             "k": 60
           },
           "sagittal": {
             "axis": 0,
             "sliceIndex": 125,
-            "areaVoxelCount": 25,
+            "areaVoxelCount": 26,
             "voxel": {
               "i": 125,
               "j": 126,
@@ -4458,21 +4842,21 @@
           "coronal": {
             "axis": 1,
             "sliceIndex": 126,
-            "areaVoxelCount": 19,
+            "areaVoxelCount": 20,
             "voxel": {
-              "i": 126,
+              "i": 125,
               "j": 126,
               "k": 60
             }
           },
           "axial": {
             "axis": 2,
-            "sliceIndex": 61,
-            "areaVoxelCount": 22,
+            "sliceIndex": 60,
+            "areaVoxelCount": 25,
             "voxel": {
-              "i": 126,
-              "j": 126,
-              "k": 61
+              "i": 125,
+              "j": 127,
+              "k": 60
             }
           }
         },
@@ -4482,14 +4866,16 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": true,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
-          "sliceFilledVoxelCount": 12,
-          "removedVoxelCount": 12,
+          "sliceFilledVoxelCount": 0,
+          "removedVoxelCount": 0,
           "addedVoxelCount": 0,
           "filledVoxelCount": 0,
-          "netVoxelChange": -12
+          "netVoxelChange": 0
         }
       },
       "quizTargets": [
@@ -4608,6 +4994,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -4638,6 +5026,128 @@
         }
       ],
       "reviewNote": "Split manually from coarse brainstem label."
+    },
+    {
+      "id": "cerebral_aqueduct",
+      "displayName": "Cerebral aqueduct",
+      "targetName": "Cerebral aqueduct",
+      "laterality": "midline",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "ventricles",
+        "csf_spaces",
+        "brainstem"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Cerebral aqueduct. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "High-yield small CSF channel between third and fourth ventricles.",
+        "Review flag: needs_manual_localization.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Cerebral aqueduct",
+        "cerebral aqueduct"
+      ],
+      "aliases": [],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Cerebral aqueduct"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 56,
+      "color": "#86f24e",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/056_cerebral_aqueduct.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46013,
+        "sha256": "78f0ee14342304ae6a994d5245217d460b22e97ace6d1a853dbc290d4b956af5",
+        "voxelCount": 42,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 128,
+            "j": 103,
+            "k": 60
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 128,
+            "areaVoxelCount": 42,
+            "voxel": {
+              "i": 128,
+              "j": 103,
+              "k": 60
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 102,
+            "areaVoxelCount": 9,
+            "voxel": {
+              "i": 128,
+              "j": 102,
+              "k": 59
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 55,
+            "areaVoxelCount": 4,
+            "voxel": {
+              "i": 128,
+              "j": 100,
+              "k": 55
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": true,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 0,
+          "removedVoxelCount": 0,
+          "addedVoxelCount": 0,
+          "filledVoxelCount": 0,
+          "netVoxelChange": 0
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "cerebral_aqueduct_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Cerebral aqueduct.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "High-yield small CSF channel between third and fourth ventricles."
     },
     {
       "id": "genu_of_the_corpus_callosum",
@@ -4745,6 +5255,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -4882,6 +5394,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -5029,6 +5543,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -5326,6 +5842,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -5584,6 +6102,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -5748,6 +6268,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 4,
           "removedIslandVoxelCount": 7,
@@ -5885,6 +6407,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -5970,9 +6494,9 @@
         "url": "annotations/076_occipital_horn_of_the_lateral_ventricle.nii.gz",
         "sourceKind": "accepted_annotation",
         "reviewStatus": "accepted",
-        "bytes": 45898,
-        "sha256": "3350e6557c3b335f120ce7370e7a72d8d25ec07f411b729d2564b9991f3cc1cf",
-        "voxelCount": 9,
+        "bytes": 45928,
+        "sha256": "607e8f21db1450358070796ad0d7e04c14415ea8fc299d8e4edce578d15e8e80",
+        "voxelCount": 25,
         "bestSlices": {
           "coordinateSpace": "viewer_ras_voxel",
           "shape": [
@@ -5981,37 +6505,37 @@
             160
           ],
           "centroidVoxel": {
-            "i": 101,
-            "j": 73,
+            "i": 102,
+            "j": 72,
             "k": 69
           },
           "sagittal": {
             "axis": 0,
-            "sliceIndex": 101,
-            "areaVoxelCount": 5,
+            "sliceIndex": 102,
+            "areaVoxelCount": 12,
             "voxel": {
-              "i": 101,
-              "j": 73,
+              "i": 102,
+              "j": 72,
               "k": 69
             }
           },
           "coronal": {
             "axis": 1,
-            "sliceIndex": 73,
-            "areaVoxelCount": 4,
+            "sliceIndex": 74,
+            "areaVoxelCount": 9,
             "voxel": {
-              "i": 102,
-              "j": 73,
-              "k": 68
+              "i": 101,
+              "j": 74,
+              "k": 69
             }
           },
           "axial": {
             "axis": 2,
             "sliceIndex": 69,
-            "areaVoxelCount": 6,
+            "areaVoxelCount": 13,
             "voxel": {
               "i": 102,
-              "j": 73,
+              "j": 72,
               "k": 69
             }
           }
@@ -6022,14 +6546,16 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": true,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
-          "sliceFilledVoxelCount": 16,
-          "removedVoxelCount": 16,
+          "sliceFilledVoxelCount": 0,
+          "removedVoxelCount": 0,
           "addedVoxelCount": 0,
           "filledVoxelCount": 0,
-          "netVoxelChange": -16
+          "netVoxelChange": 0
         }
       },
       "quizTargets": [
@@ -6159,6 +6685,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -6436,6 +6964,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 2,
           "removedIslandVoxelCount": 8,
@@ -6570,6 +7100,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -6708,6 +7240,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 2,
           "removedIslandVoxelCount": 4,
@@ -7623,6 +8157,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -7728,6 +8264,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -7836,6 +8374,8 @@
           "sliceFillAxis": "axial",
           "smoothSigma": 0.75,
           "smoothThreshold": 0.5,
+          "smoothMinVoxels": 100,
+          "skippedSmoothing": false,
           "closeIterations": 1,
           "removedIslandCount": 0,
           "removedIslandVoxelCount": 0,
@@ -7859,11 +8399,11 @@
     }
   ],
   "summary": {
-    "structureCount": 61,
-    "overlayCount": 61,
+    "structureCount": 65,
+    "overlayCount": 65,
     "missingOverlayCount": 0,
     "targetStructureCount": 100,
-    "acceptedOverlayCount": 29
+    "acceptedOverlayCount": 33
   },
   "sourceFiles": {
     "finalizedDir": "data/finalized",
