@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "kind": "niivue_static_study",
-  "generatedAt": "2026-07-05T00:33:14+00:00",
+  "generatedAt": "2026-07-05T15:54:19+00:00",
   "study": {
     "id": "nki_a00039636_t1",
     "title": "Neuroradiology Quizzer Review Build",
@@ -3351,6 +3351,124 @@
       "reviewNote": "Good cortical target; use learner-facing name."
     },
     {
+      "id": "foramen_magnum",
+      "displayName": "Foramen magnum",
+      "targetName": "Foramen magnum",
+      "laterality": "midline",
+      "difficulty": "beginner",
+      "audienceLevel": "beginner",
+      "systems": [
+        "skull_base"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Foramen magnum. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "Large skull-base landmark; manual point or contour.",
+        "Review flag: needs_manual_localization.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Foramen magnum",
+        "foramen magnum"
+      ],
+      "aliases": [],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Foramen magnum"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 28,
+      "color": "#4eb5f2",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/028_foramen_magnum.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46137,
+        "sha256": "ed24adde5d5bb2c6ea3c22510802252b784ed108cadb091166b87da1c2743808",
+        "voxelCount": 978,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 127,
+            "j": 94,
+            "k": 12
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 127,
+            "areaVoxelCount": 93,
+            "voxel": {
+              "i": 127,
+              "j": 95,
+              "k": 12
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 94,
+            "areaVoxelCount": 32,
+            "voxel": {
+              "i": 127,
+              "j": 94,
+              "k": 12
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 12,
+            "areaVoxelCount": 924,
+            "voxel": {
+              "i": 127,
+              "j": 94,
+              "k": 12
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 173,
+          "removedVoxelCount": 173,
+          "addedVoxelCount": 0,
+          "filledVoxelCount": 0,
+          "netVoxelChange": -173
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "foramen_magnum_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Foramen magnum.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "Large skull-base landmark; manual point or contour."
+    },
+    {
       "id": "medulla_oblongata",
       "displayName": "Medulla oblongata",
       "targetName": "Medulla oblongata",
@@ -3617,6 +3735,126 @@
         }
       ],
       "reviewNote": "Rename learner-facing label to Cerebellum or Cerebellar hemisphere."
+    },
+    {
+      "id": "meckel_s_cave",
+      "displayName": "Meckel's cave",
+      "targetName": "Meckel's cave",
+      "laterality": "left",
+      "difficulty": "advanced",
+      "audienceLevel": "advanced",
+      "systems": [
+        "skull_base",
+        "cranial_nerves",
+        "csf_spaces"
+      ],
+      "description": "Draft T1 MPRAGE annotation target for Meckel's cave. This entry needs localization and QC before viewer release.",
+      "relationships": {},
+      "clinicalNotes": [
+        "Source strategy: manual.",
+        "Trigeminal cistern; may be visible on T1 but needs QC.",
+        "Review flag: needs_manual_localization.",
+        "Localization status: manual_required (fully_place_manually) in FreeSurfer conformed T1.mgz space."
+      ],
+      "acceptedAnswers": [
+        "Meckel's cave",
+        "meckel's cave"
+      ],
+      "aliases": [],
+      "references": [
+        "Target tab curation workbook",
+        "radiology_landmark_candidate_list"
+      ],
+      "quizQuestions": [],
+      "includeInViewer": true,
+      "sourceLabels": [
+        {
+          "source": "manual_t1_annotation",
+          "label": "Meckel's cave"
+        }
+      ],
+      "sourceStrategy": "manual",
+      "userAction": "fully_place_manually",
+      "localizationStatus": "manual_required",
+      "labelValue": 36,
+      "color": "#eb4ef2",
+      "hasOverlay": true,
+      "overlay": {
+        "url": "annotations/036_meckel_s_cave.nii.gz",
+        "sourceKind": "accepted_annotation",
+        "reviewStatus": "accepted",
+        "bytes": 46161,
+        "sha256": "4fbb9fd417215401819b18a5927a61581afb0806a5d9e3d6b5e5845443f17c5a",
+        "voxelCount": 370,
+        "bestSlices": {
+          "coordinateSpace": "viewer_ras_voxel",
+          "shape": [
+            256,
+            256,
+            160
+          ],
+          "centroidVoxel": {
+            "i": 111,
+            "j": 130,
+            "k": 40
+          },
+          "sagittal": {
+            "axis": 0,
+            "sliceIndex": 113,
+            "areaVoxelCount": 70,
+            "voxel": {
+              "i": 113,
+              "j": 131,
+              "k": 41
+            }
+          },
+          "coronal": {
+            "axis": 1,
+            "sliceIndex": 130,
+            "areaVoxelCount": 57,
+            "voxel": {
+              "i": 112,
+              "j": 130,
+              "k": 40
+            }
+          },
+          "axial": {
+            "axis": 2,
+            "sliceIndex": 41,
+            "areaVoxelCount": 42,
+            "voxel": {
+              "i": 112,
+              "j": 130,
+              "k": 41
+            }
+          }
+        },
+        "maskCleanup": {
+          "enabled": true,
+          "minIslandVoxels": 12,
+          "sliceFillAxis": "axial",
+          "smoothSigma": 0.75,
+          "smoothThreshold": 0.5,
+          "closeIterations": 1,
+          "removedIslandCount": 0,
+          "removedIslandVoxelCount": 0,
+          "sliceFilledVoxelCount": 35,
+          "removedVoxelCount": 35,
+          "addedVoxelCount": 6,
+          "filledVoxelCount": 6,
+          "netVoxelChange": -29
+        }
+      },
+      "quizTargets": [
+        {
+          "id": "meckel_s_cave_mpr_1",
+          "view": "mpr",
+          "prompt": "Identify the Meckel's cave.",
+          "status": "needs_localization",
+          "hint": "Use the T1 MPRAGE anatomy and neighboring landmarks."
+        }
+      ],
+      "reviewNote": "Trigeminal cistern; may be visible on T1 but needs QC."
     },
     {
       "id": "pons",
@@ -7621,11 +7859,11 @@
     }
   ],
   "summary": {
-    "structureCount": 59,
-    "overlayCount": 59,
+    "structureCount": 61,
+    "overlayCount": 61,
     "missingOverlayCount": 0,
     "targetStructureCount": 100,
-    "acceptedOverlayCount": 27
+    "acceptedOverlayCount": 29
   },
   "sourceFiles": {
     "finalizedDir": "data/finalized",
