@@ -3360,7 +3360,7 @@
         "CC Anterior",
         "CC_Anterior"
       ],
-      "difficulty": "beginner",
+      "difficulty": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -4251,7 +4251,7 @@
         "CC Posterior",
         "CC_Posterior"
       ],
-      "difficulty": "beginner",
+      "difficulty": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -4502,7 +4502,7 @@
         "CC_Mid_Anterior",
         "CC_Mid_Posterior"
       ],
-      "difficulty": "beginner",
+      "difficulty": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -5893,7 +5893,7 @@
         "Corpus callosum rostrum",
         "corpus callosum rostrum"
       ],
-      "difficulty": "beginner",
+      "difficulty": "advanced",
       "systems": [
         "white_matter",
         "midline"

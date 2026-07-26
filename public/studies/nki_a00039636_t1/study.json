@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "kind": "niivue_static_study",
-  "generatedAt": "2026-07-05T19:49:21+00:00",
+  "generatedAt": "2026-07-26T03:24:15+00:00",
   "study": {
     "id": "nki_a00039636_t1",
     "title": "Neuroradiology Quizzer Review Build",
@@ -5074,9 +5074,9 @@
         "url": "annotations/056_cerebral_aqueduct.nii.gz",
         "sourceKind": "accepted_annotation",
         "reviewStatus": "accepted",
-        "bytes": 46013,
-        "sha256": "78f0ee14342304ae6a994d5245217d460b22e97ace6d1a853dbc290d4b956af5",
-        "voxelCount": 42,
+        "bytes": 46024,
+        "sha256": "439e79492794eb97b2c5711eab012fa29d97ed0d42084493644941decda79482",
+        "voxelCount": 54,
         "bestSlices": {
           "coordinateSpace": "viewer_ras_voxel",
           "shape": [
@@ -5086,33 +5086,33 @@
           ],
           "centroidVoxel": {
             "i": 128,
-            "j": 103,
-            "k": 60
+            "j": 102,
+            "k": 59
           },
           "sagittal": {
             "axis": 0,
             "sliceIndex": 128,
-            "areaVoxelCount": 42,
+            "areaVoxelCount": 44,
             "voxel": {
               "i": 128,
-              "j": 103,
+              "j": 102,
               "k": 60
             }
           },
           "coronal": {
             "axis": 1,
-            "sliceIndex": 102,
-            "areaVoxelCount": 9,
+            "sliceIndex": 101,
+            "areaVoxelCount": 10,
             "voxel": {
               "i": 128,
-              "j": 102,
-              "k": 59
+              "j": 101,
+              "k": 57
             }
           },
           "axial": {
             "axis": 2,
             "sliceIndex": 55,
-            "areaVoxelCount": 4,
+            "areaVoxelCount": 8,
             "voxel": {
               "i": 128,
               "j": 100,
@@ -5154,8 +5154,8 @@
       "displayName": "Genu of the corpus callosum",
       "targetName": "Genu of the corpus callosum",
       "laterality": "midline",
-      "difficulty": "beginner",
-      "audienceLevel": "beginner",
+      "difficulty": "advanced",
+      "audienceLevel": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -6306,8 +6306,8 @@
       "displayName": "Splenium of the corpus callosum",
       "targetName": "Splenium of the corpus callosum",
       "laterality": "midline",
-      "difficulty": "beginner",
-      "audienceLevel": "beginner",
+      "difficulty": "advanced",
+      "audienceLevel": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -6844,8 +6844,8 @@
       "displayName": "Body of the corpus callosum",
       "targetName": "Body of the corpus callosum",
       "laterality": "midline",
-      "difficulty": "beginner",
-      "audienceLevel": "beginner",
+      "difficulty": "advanced",
+      "audienceLevel": "advanced",
       "systems": [
         "white_matter",
         "midline"
@@ -8067,8 +8067,8 @@
       "displayName": "Rostrum of the corpus callosum",
       "targetName": "Rostrum of the corpus callosum",
       "laterality": "midline",
-      "difficulty": "beginner",
-      "audienceLevel": "beginner",
+      "difficulty": "advanced",
+      "audienceLevel": "advanced",
       "systems": [
         "white_matter",
         "midline"

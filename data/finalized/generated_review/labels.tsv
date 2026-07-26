@@ -58,7 +58,7 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 57	inferior_colliculus	Inferior colliculus	Inferior colliculus	fully_place_manually	manual_required	manual_or_external_atlas	advanced	brainstem	162	78	242
 58	anterior_limb_of_the_internal_capsule	Anterior limb of the internal capsule	Anterior limb of the internal capsule	fully_place_manually	manual_required	manual_or_external_atlas	intermediate	white_matter;basal_ganglia	242	213	78
 59	interventricular_foramen_foramen_of_monro	Interventricular foramen (foramen of Monro)	Interventricular foramen (foramen of Monro)	edit_or_replace_anchor	support_anchor_needs_edit	manual	advanced	ventricles;csf_spaces	78	90	242
-60	genu_of_the_corpus_callosum	Genu of the corpus callosum	Genu of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	white_matter;midline	242	141	78
+60	genu_of_the_corpus_callosum	Genu of the corpus callosum	Genu of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	advanced	white_matter;midline	242	141	78
 61	frontal_horn_of_the_lateral_ventricle	Frontal horn of the lateral ventricle	Frontal horn of the lateral ventricle	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	ventricles;csf_spaces	182	242	78
 62	genu_of_the_internal_capsule	Genu of the internal capsule	Genu of the internal capsule	fully_place_manually	manual_required	manual_or_external_atlas	intermediate	white_matter;basal_ganglia	242	78	214
 63	quadrigeminal_cistern	Quadrigeminal cistern	Quadrigeminal cistern	fully_place_manually	manual_required	manual	intermediate	csf_spaces;brainstem	242	203	78
@@ -73,11 +73,11 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 72	forceps_minor	Forceps minor	Forceps minor	edit_or_replace_anchor	support_anchor_needs_edit	manual_or_external_atlas	advanced	white_matter	242	79	78
 73	trigone_atrium_of_the_lateral_ventricle	Trigone (atrium) of the lateral ventricle	Trigone (atrium) of the lateral ventricle	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	ventricles;csf_spaces	200	78	242
 74	occipital_lobe	Occipital lobe	Occipital lobe	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	cortex	242	78	209
-75	splenium_of_the_corpus_callosum	Splenium of the corpus callosum	Splenium of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	white_matter;midline	78	228	242
+75	splenium_of_the_corpus_callosum	Splenium of the corpus callosum	Splenium of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	advanced	white_matter;midline	78	228	242
 76	occipital_horn_of_the_lateral_ventricle	Occipital horn of the lateral ventricle	Occipital horn of the lateral ventricle	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	ventricles;csf_spaces	242	78	143
 77	body_of_the_lateral_ventricle	Body of the lateral ventricle	Body of the lateral ventricle	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	ventricles;csf_spaces	242	78	170
 78	forceps_major	Forceps major	Forceps major	edit_or_replace_anchor	support_anchor_needs_edit	manual_or_external_atlas	advanced	white_matter	78	242	216
-79	body_of_the_corpus_callosum	Body of the corpus callosum	Body of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	beginner	white_matter;midline	242	174	78
+79	body_of_the_corpus_callosum	Body of the corpus callosum	Body of the corpus callosum	edit_or_replace_anchor	support_anchor_needs_edit	freesurfer_support_manual_refine	advanced	white_matter;midline	242	174	78
 80	centrum_semiovale	Centrum semiovale	Centrum semiovale	fully_place_manually	manual_required	manual_or_external_atlas	beginner	white_matter	242	78	99
 81	central_sulcus	Central sulcus	Central sulcus	qc_auto_point	auto_point_from_freesurfer	freesurfer_seed	beginner	cortex	199	78	242
 82	hand_bump_of_the_precentral_gyrus	Hand bump of the precentral gyrus	Hand bump of the precentral gyrus	edit_or_replace_anchor	support_anchor_needs_edit	manual	advanced	cortex	242	158	78
@@ -104,6 +104,6 @@ labelValue	id	preferredName	targetName	userAction	localizationStatus	sourceStrat
 103	subthalamic_region	Subthalamic region	Subthalamic region	fully_place_manually	manual_required	manual	beginner	deep_gray;basal_ganglia	118	217	218
 104	habenula	Habenula	Habenula	fully_place_manually	manual_required	manual	beginner	midline;deep_gray	190	214	82
 105	optic_nerve	Optic nerve	Optic nerve	fully_place_manually	manual_required	manual	beginner	cranial_nerves;skull_base;orbit	95	156	242
-106	rostrum_of_the_corpus_callosum	Rostrum of the corpus callosum	Rostrum of the corpus callosum	fully_place_manually	manual_required	manual	beginner	white_matter;midline	242	116	95
+106	rostrum_of_the_corpus_callosum	Rostrum of the corpus callosum	Rostrum of the corpus callosum	fully_place_manually	manual_required	manual	advanced	white_matter;midline	242	116	95
 107	corpus_callosum	Corpus callosum	Corpus callosum	generated_composite	composite_from_accepted_masks	accepted_composite	beginner	white_matter;midline	210	242	78
 108	pituitary_gland	Pituitary gland	Pituitary gland	fully_place_manually	manual_required	manual	beginner	skull_base;midline	242	132	78
